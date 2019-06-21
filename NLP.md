@@ -1,2 +1,5 @@
-[Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/)
-A classic textbook from Stanford.
+# Textbooks
+
+[Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/): a classic textbook from Stanford.
+
+
