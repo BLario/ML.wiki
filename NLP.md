@@ -6,5 +6,10 @@
 
 [NLP's Clever Hans Moment has Arrived](https://bheinzerling.github.io/post/clever-hans/)
 
+# Tutos
+
+[Awesome tuto about all NLP basics](https://blog.dominodatalab.com/deep-learning-illustrated-building-natural-language-processing-models/)
+
+
 
 
