@@ -4,4 +4,4 @@
 
 # Data viz
 
-* https://www.knowablemagazine.org/article/mind/2019/science-data-visualization
+* [Nice article](https://www.knowablemagazine.org/article/mind/2019/science-data-visualization)
