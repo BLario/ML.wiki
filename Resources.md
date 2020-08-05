@@ -9,3 +9,7 @@
 # Moocs
 
 * [Stanford](http://cs229.stanford.edu/syllabus.html)
+
+# Regex
+
+* [R](https://stringr.tidyverse.org/articles/regular-expressions.html)
